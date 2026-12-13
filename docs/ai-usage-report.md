@@ -19,7 +19,8 @@ ChatGPT (Codex) proposed the GitHub repository browser, generated the implementa
 | A02 | ChatGPT (Codex) | 2026-11-20 | README.md and docs/ | Documented configuration, API flow and AI use. The original report is preserved in this snapshot. |
 | A03 | ChatGPT (Codex) | 2026-11-20 | js/script.js, index.html, css/styles.css and README.md | Added an expandable visit timer. Verified timer display and tested existing search, theme and contact behavior. |
 | A04 | ChatGPT (Codex) | 2026-11-20 | docs/technical-documentation.md and full project | Recorded tests and performance limits. The GitHub tree was checked against the project files. |
-| A05 | ChatGPT (Codex) | 2026-12-13 | Supplement and private evidence assembly | Compared the original disclosure with repository history, recovered an archived PDF and packaged the November Git snapshots. This later assistance must also be included in the updated conversation record. |
+| A05 | ChatGPT (Codex) | 2026-12-13 | Supplement and private evidence assembly | Compared the original disclosure with repository history, recovered an archived PDF and packaged the November Git snapshots. The archived November conversation predates this disclosure work. |
+| A06 | ChatGPT (Codex) | 2026-12-13 | Disclosure revision and evidence index | Checked the feedback, revised the supplement and verified the archived conversation and four Git snapshots. |
 
 ## Benefits, challenges and verification
 
@@ -27,14 +28,12 @@ AI helped connect several features through one in-memory list and test failure c
 
 ## Learning outcomes and responsible use
 
-Technical points for personal review include the difference between in-memory data and localStorage, filtering before sorting, checking response.ok, and clearing the timeout in finally. GitHub Copilot and Cursor were recommendations in the original report. Only ChatGPT was reported as used.
+The application keeps fetched repositories in memory and stores only the selected language, sort order and theme in localStorage. Filtering before sorting limits the operation to matching projects. Checking response.ok handles HTTP errors that do not reject the fetch promise. The finally block clears the timeout after either success or failure.
 
-**Student review pending.** Enter the results of your own checks, what you learned, any personal changes and any other assistance used. Distinguish later checks from work done in November. Reconcile the evidence and current conversation before confirming the declaration.
+The checks described above were AI-assisted. The December correction concerns documentation and evidence only. GitHub Copilot and Cursor appeared as recommendations in the original report. Only ChatGPT was reported as used.
 
-## Declaration for the student to confirm
+## AI declaration
 
-The text below follows the wording available for Assignments 2 and 4. Check it against any separate Assignment 3 instructions. It is unsigned.
+**Awaiting personal confirmation by Saeed ALORAYJ (202338250).** The statement below is provided for review and has not yet been signed.
 
 > I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
-
-Saeed ALORAYJ · 202338250 · Confirmation date: pending
