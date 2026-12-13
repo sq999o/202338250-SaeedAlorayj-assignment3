@@ -21,6 +21,7 @@ ChatGPT (Codex) proposed the GitHub repository browser, generated the implementa
 | A04 | ChatGPT (Codex) | 2026-11-20 | docs/technical-documentation.md and full project | Recorded tests and performance limits. The GitHub tree was checked against the project files. |
 | A05 | ChatGPT (Codex) | 2026-12-13 | Supplement and private evidence assembly | Compared the original disclosure with repository history, recovered an archived PDF and packaged the November Git snapshots. The archived November conversation predates this disclosure work. |
 | A06 | ChatGPT (Codex) | 2026-12-13 | Disclosure revision and evidence index | Checked the feedback, revised the supplement and verified the archived conversation and four Git snapshots. |
+| A07 | ChatGPT (Codex) | 2026-12-13 | Final disclosure | Recorded the student’s confirmation about the original work and checked the report against the correction branch. |
 
 ## Benefits, challenges and verification
 
@@ -34,6 +35,8 @@ The checks described above were AI-assisted. The December correction concerns do
 
 ## AI declaration
 
-**Awaiting personal confirmation by Saeed ALORAYJ (202338250).** The statement below is provided for review and has not yet been signed.
+**Saeed ALORAYJ · Student ID 202338250 · Confirmed 13 December 2026**
+
+This declaration covers the original Assignment 3 work completed on 20 November. I reviewed the code and evidence and confirm that C01 was the only AI conversation used to complete that work. Later AI assistance in preparing this correction is disclosed separately above.
 
 > I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
